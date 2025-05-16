@@ -9,7 +9,7 @@
 
 
 <p> - We promise that our wiki is coming out soon, just wait and trust in future of our project✨
-https://github.com/topoichh/Anti-NSFW
+</p> <p> https://github.com/topoichh/Anti-NSFW
 
 
 </p>
