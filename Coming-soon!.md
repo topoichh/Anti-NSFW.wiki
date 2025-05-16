@@ -8,7 +8,7 @@
   </p>
 
 
-<p> - We promise that our wiki is coming out soon, just wait and trust in future of our project✨
+<p> We promise that our wiki is coming out soon, just wait and trust in future of our project✨
 </p> <p> https://github.com/topoichh/Anti-NSFW
 
 
